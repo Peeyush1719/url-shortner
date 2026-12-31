@@ -13,7 +13,8 @@ app.use(
   "http://localhost:5173",
   "https://url-shortner-tau-three.vercel.app",
   "https://url-shortner-mauve-xi.vercel.app",
-  ],
+  "https://url-shortner-xi-brown.vercel.app",
+],
     methods: ["GET", "POST", "PATCH"],
     credentials: true,
   })
